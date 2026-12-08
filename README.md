@@ -22,7 +22,7 @@
   
 **Gwangju Institute of Science and Technology (GIST)**  <sub>2025.03.01 ~</sub> 
 
-**Backend developer at [Infoteam](https://github.com/gsainfoteam)** <sub>2025.09.29 ~</sub>
+**Backend developer at [Infoteam](https://github.com/gsainfoteam)** <sub>2025.09.13 ~</sub>
 
 </div>
 
